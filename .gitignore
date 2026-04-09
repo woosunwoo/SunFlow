@@ -1,0 +1,5 @@
+.env
+_state/
+_memory/
+*.log
+.venv/
